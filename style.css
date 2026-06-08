@@ -1,0 +1,131 @@
+ * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+ }
+ 
+ body {
+   font-family: 'Poppins', Sans-Serif;
+   background-color: #ffffff;
+   min-height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+ 
+ #screen-1 {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   gap: 24px;
+   padding: 40px 20px;
+ }
+ 
+ #gift-1 img {
+   width: 200px;
+   height: 200px;
+   object-fit: cover;
+ }
+ 
+ #buttons {
+   display: flex;
+   gap: 16px;
+   align-items: center;
+   flex-wrap: wrap;
+   justify-content: center;
+ }
+ 
+ button {
+   outline: none;
+   -webkit-tap-highlight-color: transparent;
+ }
+ 
+ button:active {
+   transform: scale(0.92);
+   transition: transform 0.1s ease;
+ }
+ 
+ #yes-btn {
+   background-color: #119c2b;
+   color: #ffffff;
+   border: none;
+   border-radius: 8px;
+   padding: 14px 32px;
+   font-family: 'Poppins', Sans-Serif;
+   font-size: 1.1rem;
+   font-weight: 600;
+   cursor: pointer;
+ }
+ 
+ #no-btn {
+   background-color: #cf1a1a;
+   color: #ffffff;
+   border: none;
+   border-radius: 8px;
+   padding: 14px 32px;
+   font-family: 'Poppins', Sans-Serif;
+   font-size: 1.1rem;
+   font-weight: 600;
+   cursor: pointer;
+ }
+ 
+ #screen-2 {
+   display: none;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   min-height: 100vh;
+   gap: 24px;
+   padding: 40px 20px;
+ }
+ 
+ #screen-2 .box {
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 40px;
+  border-radius: 16px;
+  background-color: #939393ff;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+ }
+ 
+ #gift-2 img {
+   width: 200px;
+   height: 200px;
+   border-radius: 10px;
+   object-fit: cover;
+ }
+ 
+ #screen-3 {
+   display: none;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   gap: 24px;
+   padding: 20px 40px;
+ }
+ 
+ #gift-3 img {
+   width: 200px;
+   height: 200px;
+   border-radius: 10px;
+   object-fit: cover;
+ }
+ 
+ #retry-btn {
+   background-color: #0386c3;
+   color: #ffffff;
+   border: none;
+   padding: 14px 32px;
+   border-radius: 8px;
+   font-family: 'Poppins', Sans-Serif;
+   font-size: 1rem;
+   font-weight: 600;
+   cursor: pointer;
+ }
